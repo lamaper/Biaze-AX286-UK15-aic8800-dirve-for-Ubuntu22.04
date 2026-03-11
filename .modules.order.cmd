@@ -1,0 +1,1 @@
+savedcmd_/AIC8800/drivers/aic8800/modules.order := {   cat /AIC8800/drivers/aic8800/aic_load_fw/modules.order;   cat /AIC8800/drivers/aic8800/aic8800_fdrv/modules.order; :; } > /AIC8800/drivers/aic8800/modules.order
